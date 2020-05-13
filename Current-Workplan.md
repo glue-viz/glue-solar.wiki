@@ -2,7 +2,7 @@
 
 ## Last updated: 2020-05-13 
 
-## Demos / Documentaion
+## Demos / Documentation
 - Screenshots plus detailed descriptions for the below
 
 ### User Docs
@@ -14,10 +14,8 @@
 - Something something Stokes profiles?
 - Derived datasets under path, i.e. slit extraction for waves etc
 
-
 ### "Developer" Docs
 - Add custom loader for a new file format / layout (i.e. IRIS level 2 raster)
-
 
 ### Code to Write
 - Loaders:
@@ -32,12 +30,11 @@
     - WCS info for derived datasets (i.e. raster + SJI time linking) (#2)
     - Path extraction for derived datasets
 - Modify 1D profile viewer to provide sliders for extra dimensions (core) (currently collapses)
-- Autolinking (matching wavelength and time dimensions in larger cubes) (already works for Celestial dimensions) (#2)
+- Auto-linking (matching wavelength and time dimensions in larger cubes) (already works for Celestial dimensions) (#2)
 - Enable image / Movie exports, both with axes and without axes via matplotlib
 - Add support for pre-computed statistics in datasets / viewers. (https://github.com/glue-viz/glue/issues/2133)
 
-
 ### Notes
-- Autolinking based on pixel-to-pixel transformation via WCS... 
+- Auto-linking based on pixel-to-pixel transformation via WCS... 
 - For derived datasets array indexing is used 
 - Long form RTDs for the documentation 
