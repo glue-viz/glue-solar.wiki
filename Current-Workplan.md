@@ -1,5 +1,7 @@
 # Glue Solar
 
+## Last updated: 2020-05-13 
+
 ## Demos / Documentaion
 - Screenshots plus detailed descriptions for the below
 
