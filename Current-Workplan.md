@@ -38,3 +38,4 @@
 - Auto-linking based on pixel-to-pixel transformation via WCS... 
 - For derived datasets array indexing is used 
 - Long form RTDs for the documentation 
+- Worked a bit on custom `glue-solar` splash screen (https://github.com/glue-viz/glue/pull/2139)
