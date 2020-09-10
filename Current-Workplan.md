@@ -1,25 +1,25 @@
 # Glue Solar
 
-## Last updated: 2020-05-13 
+## Last updated: 2020-09-11 
 
 ## Demos / Documentation
 - Screenshots plus detailed descriptions for the below
 
 ### User Docs
-- Load a HMI and AIA file as maps, overplot with colormaps (#1)
-- Load IRIS lvl 2 raster + SJI data together (#2)
+- Load a HMI and AIA file as maps, overplot with colormaps (#1) (Completed, see: https://github.com/glue-viz/glue-solar/pull/17)
+- Load IRIS lvl 2 raster + SJI data together (#2) (Completed, see: https://github.com/glue-viz/glue-solar/pull/18)
 - Spectra under mouse position (via derived datasets, explain the difference) (3D only) (#3)
 - 3 viewers of same 4D dataset: image (space), image (wave, time), 1D profile (wave) (#4)
-- Under mouse cursor >3D, wave / time 2D plot & 1D profile plot(derived)
+- Under mouse cursor >3D, wave / time 2D plot & 1D profile plot (derived)
 - Something something Stokes profiles?
-- Derived datasets under path, i.e. slit extraction for waves etc
+- Derived datasets under path, i.e. slit extraction for waves etc. (Will need discussion with Tom)
 
 ### "Developer" Docs
 - Add custom loader for a new file format / layout (i.e. IRIS level 2 raster)
 
 ### Code to Write
 - Loaders:
-    - NDData (maybe in glue core?)
+    - NDData (Maybe in glue core?) (In the works, see; 
     - NDCube (NDCube 2.0 with extra coords) (Leave it for now)
     - SST 
     - IRIS
