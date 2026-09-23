@@ -1,3 +1,5 @@
+> **Historical page, written 2020-03-27 and kept as written.** The status of every item below as of 2026-09-22 is listed under "2020 roadmap status" on the [Current Workplan](Current-Workplan) page.
+
 (Written 2020-03-27)
 
 # Things to Achieve
