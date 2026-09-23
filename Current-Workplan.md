@@ -1,6 +1,4 @@
-# glue-solar workplan
-
-Last updated: 2026-09-22. This page is a digest of the maintainers' working plan for IRIS support in glue-solar and of the glue / glue-qt changes it depends on. "Implemented" means merged on `main`, not released.
+Last updated: 2026-09-22.
 
 ## What works today (on `main`)
 
@@ -58,25 +56,3 @@ In preferred order; none has shipped yet. Each has a prototype in the maintainer
 
 - Permanent non-goals: Level-3 FITS product generation, EIS support, a full IDL/SolarSoft widget clone, OBS XML resolver, detector mosaic reader, generic annotation framework.
 - Deferred: per-scan absolute WCS inside 4D stacks, movie/sequence export, decoded OBSID enrichment, red-blue asymmetry and 4D moments, density diagnostics, browser date widgets and pre-scan time-range search, native macOS extras beyond glue-qt 68.
-
-## 2020 roadmap status
-
-The [Short Term Roadmap](Short-Term-Roadmap) (2020-03-27) and the previous version of this page (2020-09-11) listed the following; status as of 2026-09-22:
-
-| 2020 item | Status |
-| --- | --- |
-| Docs: AIA/HMI maps (#17), IRIS raster + SJI (#18), loader customization (#33) | Merged in 2020; the IRIS and developer pages are being corrected (WP9) |
-| Automatic solar colormap selection | Done (sunpy colormaps registered; `preferred_cmap` from the map; IRIS SJI/AIA colormaps) |
-| N-D WCS autolinking (glue #2161) | Celestial autolinking works; IRIS low-level WCS needs glue 2595; time axes are still not autolinked (WP1, WP4) |
-| 1D profile sliders instead of collapsing (glue #2167) | Reworked as glue 2596/2601 and glue-qt 70 |
-| Spectrum / value under the mouse | Cursor readout shows position and value; a one-pixel subset with the slice profile gives the spectrum |
-| Three viewers of one 4D dataset; wave/time plot under the cursor | Stacked-raster profile guide exists; coordinated quicklook is WP4 |
-| Derived datasets from pixel selections (icon, WCS, links) | The 2020 pixel-extraction tool was removed in the 2024 repository retemplate and is recoverable from history; glue has point selection and `IndexedData` without an extraction UI. Unscheduled |
-| Derived dataset under a drawn path (slit extraction) | glue 1.26 ships `PathSlicedData` (glue #2579); no Qt tool registered yet. Unscheduled candidate |
-| Raster + SJI time linking for derived data | `Time` component exists on every IRIS dataset; nearest-exposure links are WP4 |
-| Dask support | glue has dask components and sampled statistics; the IRIS loader has not needed them |
-| Image / movie export with and without axes | Only single-frame export exists. Unscheduled |
-| Loaders: NDData/NDCube (glue #2164), SST, IRIS, EIS, DKIST | IRIS and sunpy Map done; empty SST module removed; EIS is a non-goal; generic NDCube and DKIST loaders unplanned |
-| Stokes profiles | Not applicable to IRIS; would need an SST/DKIST loader first |
-| Pre-computed statistics (glue issue #2133) | Open upstream; nothing here depends on it |
-| glue-solar splash screen (glue #2139) | Dropped |
